@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+    <title>English Literature</title>
+    <!-- Font Awesome for the hamburger icon (free) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    
+</head>
+<body>
+
+    <!-- ====== NAVBAR ====== -->
+    <nav class="navbar">
+    <div class="nav-left">
+        <div class="logo">
+            <a href="#"><img src="./images/logo.jpg" alt="My Site Logo" class="logo-img"></a>
+        </div>
+        <ul class="nav-links" id="navLinks">
+    <li><a href="#">Home</a></li>
+    <li class="dropdown">
+        <a href="#">
+            Topics <i class="fas fa-chevron-down"></i>
+        </a>
+        <ul class="dropdown-menu">
+            <li><a href="poetry.html">Poetry</a></li>
+            <li><a href="poetry.html">Fiction</a></li>
+            <li><a href="poetry.html">History</a></li>
+            <li><a href="poetry.html">Criticism</a></li>
+            <li><a href="poetry.html">Reflections</a></li>
+        </ul>
+    </li>
+    <li><a href="reviews.html">Reviews</a></li>
+    <li><a href="contact.html">Contact</a></li>
+</ul>
+    </div>
+
+    <div class="nav-right">
+        <!-- Search: now pure CSS hover -->
+        <div class="search-wrapper">
+            <input type="text" class="search-input" placeholder="Search..." />
+            <button class="search-toggle">
+                <i class="fas fa-search"></i>
+            </button>
+        </div>
+        <button class="hamburger" id="hamburgerBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+    </div>
+</nav>
+
+    <!-- ====== HERO SLIDESHOW ====== -->
+    <section class="slideshow-container" id="slideshowContainer">
+        <!-- Slide 1: Poetry -->
+        <div class="slide active" data-slide="0">
+            <div class="slide-bg" style="background-image: url('images/poetrybg.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <span class="slide-tag">Explore</span>
+                <h1>Poetry</h1>
+                <p>Verses that linger. Words that echo. Discover the rhythm of language.</p>
+                <a href="poetry.html" class="slide-btn">Explore Poetry →</a>
+            </div>
+        </div>
+
+        <!-- Slide 2: Fiction -->
+        <div class="slide" data-slide="1">
+            <div class="slide-bg" style="background-image: url('images/fictionbg.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <span class="slide-tag">Explore</span>
+                <h1>Fiction</h1>
+                <p>Stories that transport. Worlds that exist between the pages.</p>
+                <a href="poetry.html" class="slide-btn">Explore Fiction →</a>
+            </div>
+        </div>
+
+        <!-- Slide 3: History -->
+        <div class="slide" data-slide="2">
+            <div class="slide-bg" style="background-image: url('images/historybg.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <span class="slide-tag">Explore</span>
+                <h1>History</h1>
+                <p>Echoes of the past. Lessons in ink. The stories that shaped us.</p>
+                <a href="poetry.html" class="slide-btn">Explore History →</a>
+            </div>
+        </div>
+
+        <!-- Slide 4: Criticism -->
+        <div class="slide" data-slide="3">
+            <div class="slide-bg" style="background-image: url('images/criticismbg.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <span class="slide-tag">Explore</span>
+                <h1>Criticism</h1>
+                <p>Reading between the lines. Unpacking meaning, one page at a time.</p>
+                <a href="poetry.html" class="slide-btn">Explore Criticism →</a>
+            </div>
+        </div>
+
+        <!-- Slide 5: Reflections -->
+        <div class="slide" data-slide="4">
+            <div class="slide-bg" style="background-image: url('images/reflectionsbg.jpg');"></div>
+            <div class="slide-overlay"></div>
+            <div class="slide-content">
+                <span class="slide-tag">Explore</span>
+                <h1>Reflections</h1>
+                <p>Personal journeys. Quiet thoughts. The intimate side of reading.</p>
+                <a href="poetry.html" class="slide-btn">Explore Reflections →</a>
+            </div>
+        </div>
+
+        <!-- Navigation Arrows -->
+        <button class="slide-arrow slide-arrow-left" id="prevSlide">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="slide-arrow slide-arrow-right" id="nextSlide">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+        <!-- Dots / Indicators -->
+        <div class="slide-dots" id="slideDots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+            <span class="dot" data-index="4"></span>
+        </div>
+    </section>
+    <!-- ====== LATEST ARTICLES ====== -->
+    <section class="articles-section">
+        <div class="articles-header">
+            <h2>Latest Articles</h2>
+            <p>Explore our recent writing on literature, poetry, and the art of reading.</p>
+        </div>
+        <div class="articles-list">
+            <!-- Article 1: Poetry -->
+            <article class="article-item">
+                <a href="poem.html">
+                    <div class="article-image">
+                        <img src="images/poetrybg.jpg" alt="Poetry" />
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Poetry</span>
+                        <h3>The Echo of Silence</h3>
+                        <p>A quiet reflection on the moments between words.</p>
+                        <span class="article-read-more">Read More →</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Article 2: Fiction -->
+            <article class="article-item">
+                <a href="poem.html">
+                    <div class="article-image">
+                        <img src="images/fictionbg.jpg" alt="Fiction" />
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">Fiction</span>
+                        <h3>The Last Chapter</h3>
+                        <p>A story about endings and what we carry forward.</p>
+                        <span class="article-read-more">Read More →</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Article 3: History -->
+            <article class="article-item">
+                <a href="poem.html">
+                    <div class="article-image">
+                        <img src="images/historybg.jpg" alt="History" />
+                    </div>
+                    <div class="article-content">
+                        <span class="article-category">History</span>
+                        <h3>Ink and Revolution</h3>
+                        <p>How the written word shaped movements and history.</p>
+                        <span class="article-read-more">Read More →</span>
+                    </div>
+                </a>
+            </article>
+        </div>
+
+    <!-- ====== ABOUT ME ====== -->
+    <section class="about-section">
+        <div class="about-container">
+            <div class="about-image">
+                <img src="images/profile.png" alt="Zahra Dehghani" />
+            </div>
+            <div class="about-content">
+                <span class="about-tag">About Me</span>
+                <h2>Hi, I'm Zahra Dehghani.</h2>
+                <p>
+                    I'm a final-year English Literature student at Yazd University, passionate about poetry, fiction, and the art of storytelling. I also love programming, and this site is where those two worlds meet—a digital space for my thoughts on literature, book reviews, and quiet reflections.
+
+Words and code: two ways of building worlds. Welcome to mine.
+                </p>
+                <div class="about-actions">
+                    <a href="contact.html" class="contact-btn">
+                        <i class="fas fa-envelope"></i> Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ====== BACK TO TOP BUTTON ====== -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Column 1: Brand -->
+            <div class="footer-col">
+                <h3 class="footer-logo">MySite</h3>
+                <p class="footer-desc">
+                    Exploring literature, poetry, and the art of reading. 
+                    A space where words and code meet.
+                </p>
+            </div>
+
+            <!-- Column 2: Quick Links -->
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="poetry.html">Poetry</a></li>
+                    <li><a href="poetry.html">Fiction</a></li>
+                    <li><a href="poetry.html">History</a></li>
+                    <li><a href="poetry.html">Criticism</a></li>
+                    <li><a href="poetry.html">Reflections</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Zahra Dehghani. Built with <i class="fas fa-heart"></i> and lots of coffee.</p>
+        </div>
+    </footer>
+    
+</body>
+</html>

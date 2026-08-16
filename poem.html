@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Echo of Silence — Zahra Dehghani</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Poetry Page Specific Styles (includes poem page styles) -->
+    <link rel="stylesheet" href="poetry.css" />
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ============================================================
+         NAVBAR (Copy from index.html or poetry.html)
+         ============================================================ -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.jpg" alt="My Site Logo" class="logo-img" /></a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">
+                        Topics <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="poetry.html">Poetry</a></li>
+                        <li><a href="fiction.html">Fiction</a></li>
+                        <li><a href="history.html">History</a></li>
+                        <li><a href="criticism.html">Criticism</a></li>
+                        <li><a href="reflections.html">Reflections</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-right">
+            <div class="search-wrapper">
+                <input type="text" class="search-input" placeholder="Search..." />
+                <button class="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================================
+         POEM CONTENT
+         ============================================================ -->
+    <main class="poem-page">
+
+        <!-- Back Link -->
+        <a href="poetry.html" class="poem-back">
+            <i class="fas fa-arrow-left"></i> Back to Poetry
+        </a>
+
+        <!-- Poem Header -->
+        <header class="poem-header">
+            <h1>The Echo of Silence</h1>
+            <div class="poem-meta-info">
+                <span class="poem-author-name">by Zahra Dehghani</span>
+                <span class="poem-date">· 2025</span>
+            </div>
+            <div class="poem-divider"></div>
+        </header>
+
+        <!-- Poem Body -->
+        <div class="poem-body-full">
+
+            <div class="poem-stanza">
+                <p>In the quiet between words,</p>
+                <p>where meaning lingers like morning mist,</p>
+                <p>I found a rhythm that held me</p>
+                <p>and taught me how to listen.</p>
+            </div>
+
+            <div class="poem-stanza">
+                <p>Each syllable a step,</p>
+                <p>each pause a breath,</p>
+                <p>the silence spoke in curves</p>
+                <p>I hadn't learned to read.</p>
+            </div>
+
+            <div class="poem-stanza">
+                <p>And in that hollow space,</p>
+                <p>where language meets the unsaid,</p>
+                <p>I heard the echo of everything</p>
+                <p>I'd been afraid to name.</p>
+            </div>
+
+            <div class="poem-stanza">
+                <p>Now I carry that silence with me,</p>
+                <p>not as absence, but as a compass—</p>
+                <p>a reminder that the most important things</p>
+                <p>are often the ones we cannot say.</p>
+            </div>
+
+        </div>
+
+        <!-- Footer Note -->
+        <div class="poem-footer-note">
+            <p>— Originally published in <em>Quiet Hours</em>, 2025</p>
+        </div>
+
+    </main>
+
+    <!-- ============================================================
+         BACK TO TOP BUTTON
+         ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================
+         FOOTER (Brown for poetry pages)
+         ============================================================ -->
+    <footer class="footer poetry-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">MySite</h3>
+                <p class="footer-desc">
+                    Exploring literature, poetry, and the art of reading.
+                    A space where words and code meet.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="poetry.html">Poetry</a></li>
+                    <li><a href="poetry.html">Fiction</a></li>
+                    <li><a href="poetry.html">History</a></li>
+                    <li><a href="poetry.html">Criticism</a></li>
+                    <li><a href="poetry.html">Reflections</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Zahra Dehghani. Built with <i class="fas fa-heart"></i> and lots of tea.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

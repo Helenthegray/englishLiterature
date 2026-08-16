@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — My Literature Site</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Contact Page Specific Styles -->
+    <link rel="stylesheet" href="contact.css" />
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ============================================================
+         NAVBAR
+         ============================================================ -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.jpg" alt="My Site Logo" class="logo-img" /></a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">
+                        Topics <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="poetry.html">Poetry</a></li>
+                        <li><a href="poetry.html">Fiction</a></li>
+                        <li><a href="poetry.html">History</a></li>
+                        <li><a href="poetry.html">Criticism</a></li>
+                        <li><a href="poetry.html">Reflections</a></li>
+                    </ul>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html" class="active-link">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-right">
+            <div class="search-wrapper">
+                <input type="text" class="search-input" placeholder="Search..." />
+                <button class="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================================
+         CONTACT PAGE
+         ============================================================ -->
+    <main class="contact-page">
+
+        <!-- Page Title -->
+        <div class="contact-header">
+            <h1>Contact Me</h1>
+            <p>Have a question, a thought, or just want to say hello? I'd love to hear from you.</p>
+        </div>
+
+        <!-- Contact Box -->
+        <div class="contact-box">
+
+            <!-- Left Column: Message -->
+            <div class="contact-left">
+                <label for="message">Message</label>
+                <textarea id="message" rows="8" placeholder="Write your message here..."></textarea>
+            </div>
+
+            <!-- Right Column: User Info -->
+            <div class="contact-right">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" />
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"/>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span class="optional">(optional)</span></label>
+                    <input type="email" id="email"/>
+                </div>
+
+                <button type="submit" class="contact-btn">
+                    <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+            </div>
+
+        </div>
+
+        <!-- Decorative Divider -->
+        <div class="contact-divider">
+            <span>✻</span>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info">
+            <div class="info-item">
+                <i class="fas fa-envelope"></i>
+                <span>helenzzzzd@gmail</span>
+            </div>
+            <div class="info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>Yazd, Iran</span>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ============================================================
+         BACK TO TOP BUTTON
+         ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="footer contact-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">MySite</h3>
+                <p class="footer-desc">
+                    Exploring literature, poetry, and the art of reading.
+                    A space where words and code meet.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="poetry.html">Poetry</a></li>
+                    <li><a href="poetry.html">Fiction</a></li>
+                    <li><a href="poetry.html">History</a></li>
+                    <li><a href="poetry.html">Criticism</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Zahra Dehghani. Built with <i class="fas fa-heart"></i> and lots of tea.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

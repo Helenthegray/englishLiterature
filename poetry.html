@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Poetry — My Literature Site</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Poetry Page Specific Styles -->
+    <link rel="stylesheet" href="poetry.css" />
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ============================================================
+         NAVBAR
+         ============================================================ -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.jpg" alt="My Site Logo" class="logo-img" /></a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">
+                        Topics <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="poetry.html">Poetry</a></li>
+                        <li><a href="fiction.html">Fiction</a></li>
+                        <li><a href="history.html">History</a></li>
+                        <li><a href="criticism.html">Criticism</a></li>
+                        <li><a href="reflections.html">Reflections</a></li>
+                    </ul>
+                </li>
+                <li><a href="#">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-right">
+            <div class="search-wrapper">
+                <input type="text" class="search-input" placeholder="Search..." />
+                <button class="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================================
+         POETRY HERO with Search Box
+         ============================================================ -->
+    <section class="poetry-hero" style="background-image: url('images/poetryPbg.jpg');">
+        <div class="poetry-hero-overlay"></div>
+        <div class="poetry-hero-content">
+            <h1>Poetry</h1>
+            <p>Verses that linger. Words that echo. Discover the rhythm of language.</p>
+
+            <!-- Search Box -->
+            <div class="poetry-search">
+                <div class="search-row">
+                    <input type="text" id="poemSearchInput" placeholder="Search poems by title, author, or keyword..." />
+                    <button id="poemSearchBtn"><i class="fas fa-search"></i> Search</button>
+                </div>
+                <div id="searchResultsInfo" style="color: rgba(255,255,255,0.7); font-size: 0.85rem; min-height: 1.5rem; margin-top: 0.3rem;"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         MAIN CONTENT
+         ============================================================ -->
+    <section class="poetry-main">
+
+        <!-- LEFT: Poem Cards -->
+        <div class="poem-cards-wrapper">
+            <div class="poem-cards-header">
+                <h2 id="poemsHeading">Recent Poems</h2>
+                <div class="carousel-nav">
+                    <button id="prevPoems"><i class="fas fa-chevron-left"></i></button>
+                    <button id="nextPoems"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div id="noResultsMessage" style="display: none; text-align: center; padding: 3rem 1rem; background: white; border-radius: 12px; color: #6b4c3a;">
+                <i class="fas fa-search" style="font-size: 2rem; color: #b8957a; margin-bottom: 1rem; display: block;"></i>
+                <h3 style="font-family: Georgia, serif; font-weight: 400; margin-bottom: 0.5rem;">No poems found</h3>
+                <p style="color: #b8957a;">Try a different search term or browse all poems below.</p>
+                <button id="clearSearchBtn" style="margin-top: 1rem; background: #a8433a; color: white; border: none; padding: 0.5rem 2rem; border-radius: 30px; cursor: pointer; font-size: 0.9rem; transition: background 0.3s;">Clear Search</button>
+            </div>
+
+            <div class="poem-cards-grid" id="poemCardsGrid">
+    <!-- Card 1: The Echo of Silence -->
+    <div class="poem-card-item" 
+         data-title="The Echo of Silence" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="In the quiet between words, where meaning lingers like morning mist"
+         data-subject="Nature"
+         data-emotion="Humor"
+         data-audience="Teens">
+        <div class="poem-title">The Echo of Silence</div>
+        <div class="poem-excerpt">"In the quiet between words, where meaning lingers like morning mist..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2026</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+
+    <!-- Card 2: Whispers in the Dark -->
+    <div class="poem-card-item" 
+         data-title="Whispers in the Dark" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="In shadows where the moonlight fades, I found a voice that called my name"
+         data-subject="Love"
+         data-emotion="Anger"
+         data-audience="Educators">
+        <div class="poem-title">Whispers in the Dark</div>
+        <div class="poem-excerpt">"In shadows where the moonlight fades, I found a voice that called my name..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2025</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+
+    <!-- Card 3: Morning Light -->
+    <div class="poem-card-item" 
+         data-title="Morning Light" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="Golden rays that pierce the dawn, painting hope on waking walls"
+         data-subject="Love"
+         data-emotion="Humor"
+         data-audience="Teens">
+        <div class="poem-title">Morning Light</div>
+        <div class="poem-excerpt">"Golden rays that pierce the dawn, painting hope on waking walls..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2024</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+
+    <!-- Card 4: The Last Page -->
+    <div class="poem-card-item" 
+         data-title="The Last Page" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="After the final word is read, silence becomes the loudest sound"
+         data-subject="History"
+         data-emotion="Anger"
+         data-audience="Educators">
+        <div class="poem-title">The Last Page</div>
+        <div class="poem-excerpt">"After the final word is read, silence becomes the loudest sound..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2024</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+
+    <!-- Card 5: Quiet Hours -->
+    <div class="poem-card-item" 
+         data-title="Quiet Hours" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="In the stillness of the afternoon, I found a language without words"
+         data-subject="Nature"
+         data-emotion="Humor"
+         data-audience="Educators">
+        <div class="poem-title">Quiet Hours</div>
+        <div class="poem-excerpt">"In the stillness of the afternoon, I found a language without words..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2024</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+
+    <!-- Card 6: Beneath the Oak -->
+    <div class="poem-card-item" 
+         data-title="Beneath the Oak" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="Where ancient branches hold the sky, I wrote my name in falling leaves"
+         data-subject="Nature"
+         data-emotion="Anger"
+         data-audience="Teens">
+        <div class="poem-title">Beneath the Oak</div>
+        <div class="poem-excerpt">"Where ancient branches hold the sky, I wrote my name in falling leaves..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2023</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+
+    <!-- Card 7: Fading Ink -->
+    <div class="poem-card-item" 
+         data-title="Fading Ink" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="The letters blur on yellowed pages, memories dissolving into time"
+         data-subject="History"
+         data-emotion="Anger"
+         data-audience="Educators">
+        <div class="poem-title">Fading Ink</div>
+        <div class="poem-excerpt">"The letters blur on yellowed pages, memories dissolving into time..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2023</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+
+    <!-- Card 8: Embers -->
+    <div class="poem-card-item" 
+         data-title="Embers" 
+         data-author="Zahra Dehghani" 
+         data-excerpt="A fire that once burned bright now glows in embers, soft and warm"
+         data-subject="Love"
+         data-emotion="Humor"
+         data-audience="Teens">
+        <div class="poem-title">Embers</div>
+        <div class="poem-excerpt">"A fire that once burned bright now glows in embers, soft and warm..."</div>
+        <div class="poem-meta">
+            <span>Someone · 2023</span>
+            <a href="poem.html" class="read-link">Read More →</a>
+        </div>
+    </div>
+</div>
+        </div>
+
+        <!-- RIGHT: Sidebar Filters -->
+        <aside class="poetry-sidebar">
+            <h3><i class="fas fa-sliders-h" style="color: #a8433a; margin-right: 0.5rem;"></i> Filter Poems</h3>
+
+            <div class="filter-group">
+                <h4>Subjects</h4>
+                <label><input type="checkbox" value="History" /> History</label>
+                <label><input type="checkbox" value="Love" /> Love</label>
+                <label><input type="checkbox" value="Nature" /> Nature</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Emotions</h4>
+                <label><input type="checkbox" value="Anger" /> Anger</label>
+                <label><input type="checkbox" value="Humor" /> Humor</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Audiences</h4>
+                <label><input type="checkbox" value="Educators" /> Educators</label>
+                <label><input type="checkbox" value="Teens" /> Teens</label>
+            </div>
+
+            <button id="clearFiltersBtn" style="width: 100%; margin-top: 1rem; padding: 0.5rem; background: #f5ede4; border: 1px solid #d4c0a8; border-radius: 8px; color: #6b4c3a; cursor: pointer; font-size: 0.85rem; transition: background 0.2s;">Clear All Filters</button>
+        </aside>
+    </section>
+
+    <!-- ============================================================
+         BACK TO TOP BUTTON
+         ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="footer poetry-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">MySite</h3>
+                <p class="footer-desc">
+                    Exploring literature, poetry, and the art of reading.
+                    A space where words and code meet.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="poetry.html">Poetry</a></li>
+                    <li><a href="poetry.html">Fiction</a></li>
+                    <li><a href="poetry.html">History</a></li>
+                    <li><a href="poetry.html">Criticism</a></li>
+                    <li><a href="poetry.html">Reflections</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Zahra Dehghani. Built with <i class="fas fa-heart"></i> and lots of tea.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+</html>

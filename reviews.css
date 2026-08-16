@@ -1,0 +1,324 @@
+/* ============================================
+   REVIEWS PAGE STYLES
+   Brownish + Red Theme
+   ============================================ */
+
+/* ---------- REVIEWS HERO ---------- */
+.reviews-hero {
+    position: relative;
+    width: 100%;
+    height: 50vh;
+    min-height: 400px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reviews-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(43, 24, 16, 0.55);
+    z-index: 1;
+}
+
+.reviews-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+}
+
+.reviews-hero-tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #94a3b8;
+    margin-bottom: 0.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 0.2rem 1.2rem;
+    border-radius: 20px;
+}
+
+.reviews-hero-content h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-family: Georgia, serif;
+}
+
+.reviews-hero-content p {
+    font-size: 1.3rem;
+    color: #cbd5e1;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* ---------- REVIEWS LIST ---------- */
+.reviews-section {
+    max-width: 1000px;
+    margin: 4rem auto;
+    padding: 0 2rem;
+}
+
+.reviews-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.reviews-header h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #2c1810;
+    font-family: Georgia, serif;
+    margin-bottom: 0.5rem;
+}
+
+.reviews-header p {
+    font-size: 1.1rem;
+    color: #6b4c3a;
+}
+
+/* ---------- REVIEW ITEMS (5 Rows, 1 Column) ---------- */
+.reviews-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.review-item {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(107, 76, 58, 0.06);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+    border-left: 4px solid #b8957a;
+}
+
+.review-item:hover {
+    box-shadow: 0 8px 30px rgba(107, 76, 58, 0.12);
+    transform: translateX(6px);
+    border-left-color: #a8433a;
+}
+
+.review-item a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+}
+
+/* ----- Review Image ----- */
+.review-image {
+    flex: 0 0 180px;
+    height: 220px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.review-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.review-item:hover .review-image img {
+    transform: scale(1.05);
+}
+
+/* ----- Review Content ----- */
+.review-content {
+    flex: 1;
+    padding: 1.8rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.review-category {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #b8957a;
+    margin-bottom: 0.3rem;
+}
+
+.review-content h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #2c1810;
+    margin-bottom: 0.1rem;
+    font-family: Georgia, serif;
+    transition: color 0.2s;
+}
+
+.review-item:hover .review-content h3 {
+    color: #a8433a;
+}
+
+.review-author {
+    font-size: 0.95rem;
+    color: #6b4c3a;
+    font-style: italic;
+    margin-bottom: 0.6rem;
+}
+
+.review-excerpt {
+    font-size: 0.95rem;
+    color: #475569;
+    line-height: 1.6;
+    margin-bottom: 0.5rem;
+    flex: 1;
+}
+
+/* ----- Read More (hidden by default, appears on hover) ----- */
+.review-read-more {
+    display: inline-block;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #b8957a;
+    transition: color 0.2s, opacity 0.3s ease, transform 0.3s ease;
+    opacity: 0;
+    transform: translateY(-4px);
+}
+
+.review-item:hover .review-read-more {
+    opacity: 1;
+    transform: translateY(0);
+    color: #a8433a;
+}
+
+.review-read-more:hover {
+    color: #6b4c3a !important;
+}
+
+/* ---------- REVIEWS FOOTER ---------- */
+.reviews-footer {
+    background: #f5ede4;
+    border-top: 1px solid #d4c0a8;
+}
+
+.reviews-footer .footer-logo {
+    color: #2c1810;
+}
+
+.reviews-footer .footer-desc {
+    color: #6b4c3a;
+}
+
+.reviews-footer .footer-col h4 {
+    color: #2c1810;
+}
+
+.reviews-footer .footer-links li a {
+    color: #6b4c3a;
+}
+
+.reviews-footer .footer-links li a:hover {
+    color: #a8433a;
+}
+
+.reviews-footer .footer-bottom {
+    color: #6b4c3a;
+}
+
+.reviews-footer .footer-bottom i.fa-heart {
+    color: #a8433a;
+}
+
+.reviews-footer .footer-container {
+    border-bottom-color: #d4c0a8;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+    .review-item a {
+        flex-direction: column;
+    }
+
+    .review-image {
+        flex: 0 0 auto;
+        height: 200px;
+        width: 100%;
+    }
+
+    .review-content {
+        padding: 1.5rem;
+    }
+
+    .review-content h3 {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 700px) {
+    .reviews-hero {
+        height: 40vh;
+        min-height: 300px;
+    }
+
+    .reviews-hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .reviews-hero-content p {
+        font-size: 1rem;
+    }
+
+    .reviews-section {
+        padding: 0 1rem;
+        margin: 2.5rem auto;
+    }
+
+    .reviews-header h2 {
+        font-size: 1.8rem;
+    }
+
+    .review-item {
+        border-left-width: 3px;
+    }
+
+    .review-item:hover {
+        transform: translateX(3px);
+    }
+
+    .review-image {
+        height: 160px;
+    }
+
+    .review-content {
+        padding: 1.2rem;
+    }
+
+    .review-content h3 {
+        font-size: 1.1rem;
+    }
+
+    .review-excerpt {
+        font-size: 0.9rem;
+    }
+
+    .review-read-more {
+        opacity: 1;
+        transform: translateY(0);
+        color: #a8433a;
+    }
+
+    .review-item .review-read-more {
+        opacity: 1;
+        transform: translateY(0);
+        color: #a8433a;
+    }
+}

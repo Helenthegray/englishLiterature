@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reviews — My Literature Site</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Reviews Page Specific Styles -->
+    <link rel="stylesheet" href="reviews.css" />
+
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <!-- ============================================================
+         NAVBAR
+         ============================================================ -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo">
+                <a href="index.html"><img src="images/logo.jpg" alt="My Site Logo" class="logo-img" /></a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown">
+                    <a href="#">
+                        Topics <i class="fas fa-chevron-down"></i>
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li><a href="poetry.html">Poetry</a></li>
+                        <li><a href="poetry.html">Fiction</a></li>
+                        <li><a href="poetry.html">History</a></li>
+                        <li><a href="poetry.html">Criticism</a></li>
+                        <li><a href="poetry.html">Reflections</a></li>
+                    </ul>
+                </li>
+                <li><a href="reviews.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="nav-right">
+            <div class="search-wrapper">
+                <input type="text" class="search-input" placeholder="Search..." />
+                <button class="search-toggle">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <button class="hamburger" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ============================================================
+         REVIEWS HERO
+         ============================================================ -->
+    <section class="reviews-hero" style="background-image: url('images/reviewsBg.jpg');">
+        <div class="reviews-hero-overlay"></div>
+        <div class="reviews-hero-content">
+            <span class="reviews-hero-tag">Explore</span>
+            <h1>Reviews</h1>
+            <p>Honest reflections on the books that shape us. From classics to contemporary.</p>
+        </div>
+    </section>
+
+    <!-- ============================================================
+         REVIEWS LIST (5 Rows, 1 Column)
+         ============================================================ -->
+    <section class="reviews-section">
+        <div class="reviews-header">
+            <h2>Book Reviews</h2>
+            <p>Thoughtful, in-depth reviews of literature old and new.</p>
+        </div>
+
+        <div class="reviews-list">
+
+            <!-- Review 1 -->
+            <article class="review-item">
+                <a href="reviewnote.html">
+                    <div class="review-image">
+                        <img src="images/reviewsbox.jpg" alt="To Kill a Mockingbird book cover" />
+                    </div>
+                    <div class="review-content">
+                        <span class="review-category">Classic</span>
+                        <h3>To Kill a Mockingbird</h3>
+                        <p class="review-author">by Harper Lee</p>
+                        <p class="review-excerpt">A timeless exploration of justice, empathy, and the loss of innocence in the American South. Lee's masterpiece remains as relevant today as it was when first published.</p>
+                        <span class="review-read-more">Read Full Review →</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Review 2 -->
+            <article class="review-item">
+                <a href="reviewnote.html">
+                    <div class="review-image">
+                        <img src="images/reviewsbox.jpg" alt="1984 book cover" />
+                    </div>
+                    <div class="review-content">
+                        <span class="review-category">Dystopian</span>
+                        <h3>1984</h3>
+                        <p class="review-author">by George Orwell</p>
+                        <p class="review-excerpt">A chilling vision of totalitarianism that has become more relevant with each passing decade. Orwell's warnings about surveillance, truth, and power continue to resonate.</p>
+                        <span class="review-read-more">Read Full Review →</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Review 3 -->
+            <article class="review-item">
+                <a href="reviewnote.html">
+                    <div class="review-image">
+                        <img src="images/reviewsbox.jpg" alt="Pride and Prejudice book cover" />
+                    </div>
+                    <div class="review-content">
+                        <span class="review-category">Romance</span>
+                        <h3>Pride and Prejudice</h3>
+                        <p class="review-author">by Jane Austen</p>
+                        <p class="review-excerpt">A razor-sharp social commentary wrapped in a timeless love story. Austen's wit and insight into human nature make this a joy to read and re-read.</p>
+                        <span class="review-read-more">Read Full Review →</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Review 4 -->
+            <article class="review-item">
+                <a href="reviewnote.html">
+                    <div class="review-image">
+                        <img src="images/reviewsbox.jpg" alt="The Great Gatsby book cover" />
+                    </div>
+                    <div class="review-content">
+                        <span class="review-category">American Classic</span>
+                        <h3>The Great Gatsby</h3>
+                        <p class="review-author">by F. Scott Fitzgerald</p>
+                        <p class="review-excerpt">A dazzling portrait of the Jazz Age that explores the American Dream, love, and the emptiness of wealth. Fitzgerald's prose is a masterclass in lyrical storytelling.</p>
+                        <span class="review-read-more">Read Full Review →</span>
+                    </div>
+                </a>
+            </article>
+
+            <!-- Review 5 -->
+            <article class="review-item">
+                <a href="reviewnote.html">
+                    <div class="review-image">
+                        <img src="images/reviewsbox.jpg" alt="Beloved book cover" />
+                    </div>
+                    <div class="review-content">
+                        <span class="review-category">Literary Fiction</span>
+                        <h3>Beloved</h3>
+                        <p class="review-author">by Toni Morrison</p>
+                        <p class="review-excerpt">A haunting, poetic meditation on memory, trauma, and the legacy of slavery. Morrison's novel is a masterpiece of American literature that demands to be read.</p>
+                        <span class="review-read-more">Read Full Review →</span>
+                    </div>
+                </a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ============================================================
+         BACK TO TOP BUTTON
+         ============================================================ -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================================
+         FOOTER
+         ============================================================ -->
+    <footer class="footer reviews-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h3 class="footer-logo">MySite</h3>
+                <p class="footer-desc">
+                    Exploring literature, poetry, and the art of reading.
+                    A space where words and code meet.
+                </p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigate</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="poetry.html">Poetry</a></li>
+                    <li><a href="poetry.html">Fiction</a></li>
+                    <li><a href="poetry.html">History</a></li>
+                    <li><a href="poetry.html">Criticism</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="currentYear"></span> Zahra Dehghani. Built with <i class="fas fa-heart"></i> and lots of tea.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

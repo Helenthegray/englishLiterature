@@ -1,0 +1,543 @@
+/* ============================================
+   POETRY PAGE STYLES
+   Brownish + Red Theme
+   ============================================ */
+
+/* ---------- IMPORT FONTS ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Georgia&display=swap');
+
+/* ---------- POETRY HERO ---------- */
+.poetry-hero {
+    position: relative;
+    width: 100%;
+    height: 70vh;
+    min-height: 500px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Fade overlay at bottom */
+.poetry-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 40%;
+    background: linear-gradient(to bottom, transparent, #faf6f0);
+    pointer-events: none;
+    z-index: 1;
+}
+
+.poetry-hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(43, 24, 16, 0.55); /* Warm dark overlay */
+    z-index: 1;
+}
+
+.poetry-hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+    max-width: 800px;
+}
+
+.poetry-hero-content h1 {
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 0.5rem;
+    letter-spacing: 2px;
+    font-family: Georgia, serif;
+}
+
+.poetry-hero-content p {
+    font-size: 1.2rem;
+    color: #e8ddd0;
+    margin-bottom: 2rem;
+}
+
+/* ---------- SEARCH BOX ---------- */
+.poetry-search {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.search-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border-radius: 50px;
+    padding: 0.3rem 0.3rem 0.3rem 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    max-width: 500px;
+    width: 100%;
+}
+
+.search-row input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 0.95rem;
+    padding: 0.5rem 0;
+}
+
+.search-row input::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.search-row button {
+    background: #a8433a;
+    border: none;
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: background 0.3s;
+}
+
+.search-row button:hover {
+    background: #8a352e;
+}
+
+/* Search filter options (3 quick tags) */
+.search-tags {
+    display: flex;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.search-tag {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.7);
+    background: rgba(255, 255, 255, 0.1);
+    padding: 0.2rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.search-tag:hover {
+    background: rgba(168, 67, 58, 0.6);
+    color: white;
+}
+
+/* ---------- MAIN LAYOUT (2 Columns) ---------- */
+.poetry-main {
+    max-width: 1400px;
+    margin: -2rem auto 4rem;
+    padding: 0 2rem;
+    position: relative;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2.5rem;
+    background: #faf6f0;
+}
+
+/* ---------- LEFT COLUMN (Poem Cards) ---------- */
+.poem-cards-wrapper {
+    background: #faf6f0;
+    padding: 0.5rem 0;
+}
+
+.poem-cards-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.poem-cards-header h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #2c1810;
+    font-family: Georgia, serif;
+}
+
+.carousel-nav {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.carousel-nav button {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid #d4c0a8;
+    background: white;
+    color: #6b4c3a;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.carousel-nav button:hover {
+    background: #6b4c3a;
+    color: white;
+}
+
+/* Poem Cards Grid (2 columns) */
+.poem-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.poem-card-item {
+    background: white;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 12px rgba(107, 76, 58, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-left: 4px solid #b8957a;
+}
+
+.poem-card-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px rgba(107, 76, 58, 0.12);
+}
+
+.poem-card-item .poem-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2c1810;
+    margin-bottom: 0.3rem;
+    font-family: Georgia, serif;
+}
+
+.poem-card-item .poem-excerpt {
+    font-size: 0.9rem;
+    color: #6b4c3a;
+    line-height: 1.6;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.poem-card-item .poem-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.75rem;
+    color: #b8957a;
+}
+
+.poem-card-item .poem-meta .read-link {
+    color: #a8433a;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: color 0.2s;
+}
+
+.poem-card-item .poem-meta .read-link:hover {
+    color: #6b4c3a;
+}
+
+/* ---------- RIGHT COLUMN (Sidebar Filters) ---------- */
+.poetry-sidebar {
+    background: white;
+    border-radius: 16px;
+    padding: 1.8rem 1.5rem;
+    box-shadow: 0 2px 12px rgba(107, 76, 58, 0.06);
+    height: fit-content;
+    border: 1px solid #ece0d0;
+}
+
+.poetry-sidebar h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c1810;
+    margin-bottom: 1.5rem;
+    font-family: Georgia, serif;
+    border-bottom: 2px solid #f5ede4;
+    padding-bottom: 0.8rem;
+}
+
+.filter-group {
+    margin-bottom: 1.5rem;
+}
+
+.filter-group h4 {
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #6b4c3a;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.6rem;
+}
+
+.filter-group label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+    color: #4a3a30;
+    cursor: pointer;
+    padding: 0.2rem 0;
+    transition: color 0.2s;
+}
+
+.filter-group label:hover {
+    color: #a8433a;
+}
+
+.filter-group input[type="checkbox"] {
+    accent-color: #a8433a;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+    .poetry-main {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .poetry-sidebar {
+        order: -1; /* Sidebar moves above cards on tablet */
+    }
+
+    .poem-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .poetry-hero {
+        height: 60vh;
+        min-height: 400px;
+    }
+
+    .poetry-hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .poetry-hero-content p {
+        font-size: 1rem;
+    }
+
+    .search-row {
+        flex-direction: column;
+        background: transparent;
+        backdrop-filter: none;
+        padding: 0;
+        border: none;
+        gap: 0.8rem;
+    }
+
+    .search-row input {
+        background: rgba(255, 255, 255, 0.12);
+        border-radius: 50px;
+        padding: 0.8rem 1.2rem;
+        width: 100%;
+        backdrop-filter: blur(4px);
+    }
+
+    .search-row button {
+        width: 100%;
+        padding: 0.8rem;
+    }
+
+    .poetry-main {
+        padding: 0 1rem;
+        margin: -1rem auto 3rem;
+    }
+
+    .poem-cards-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .poem-cards-header {
+        flex-direction: column;
+        gap: 0.8rem;
+        align-items: flex-start;
+    }
+
+    .poetry-sidebar {
+        padding: 1.2rem;
+    }
+
+    .filter-group {
+        margin-bottom: 1rem;
+    }
+}
+/* ---------- POETRY PAGE BROWN FOOTER ---------- */
+.poetry-footer {
+    background: #e8d5c0;        /* Warm brown base */
+    border-top: 1px solid #c4a88a;
+}
+
+.poetry-footer .footer-logo {
+    color: #2c1810;
+}
+
+.poetry-footer .footer-desc {
+    color: #4a3020;
+}
+
+.poetry-footer .footer-col h4 {
+    color: #2c1810;
+}
+
+.poetry-footer .footer-links li a {
+    color: #4a3020;
+}
+
+.poetry-footer .footer-links li a:hover {
+    color: #8a4a3a;
+}
+
+.poetry-footer .footer-bottom {
+    color: #4a3020;
+}
+
+.poetry-footer .footer-bottom i.fa-heart {
+    color: #8a4a3a;
+}
+
+.poetry-footer .footer-container {
+    border-bottom-color: #c4a88a;
+}
+/* ---------- POEM PAGE (Individual Poem) ---------- */
+.poem-page {
+    max-width: 800px;
+    margin: 3rem auto 4rem;
+    padding: 0 2rem;
+}
+
+/* Back Link */
+.poem-back {
+    display: inline-block;
+    font-size: 0.9rem;
+    color: #6b4c3a;
+    text-decoration: none;
+    margin-bottom: 2rem;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.poem-back i {
+    font-size: 0.8rem;
+    margin-right: 0.4rem;
+}
+
+.poem-back:hover {
+    color: #a8433a;
+    transform: translateX(-4px);
+}
+
+/* Poem Header */
+.poem-header {
+    margin-bottom: 2.5rem;
+}
+
+.poem-header h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    color: #2c1810;
+    font-family: Georgia, serif;
+    line-height: 1.2;
+    margin-bottom: 0.3rem;
+}
+
+.poem-meta-info {
+    font-size: 0.95rem;
+    color: #6b4c3a;
+}
+
+.poem-author-name {
+    font-weight: 500;
+}
+
+.poem-date {
+    color: #b8957a;
+}
+
+.poem-divider {
+    width: 80px;
+    height: 2px;
+    background: #d4c0a8;
+    margin-top: 1rem;
+}
+
+/* Poem Body */
+.poem-body-full {
+    font-family: Georgia, serif;
+    font-size: 1.2rem;
+    line-height: 2.2;
+    color: #2c1810;
+}
+
+.poem-stanza {
+    margin-bottom: 2rem;
+}
+
+.poem-stanza p {
+    margin: 0;
+    padding: 0;
+    line-height: 2.2;
+}
+
+.poem-stanza p:first-child {
+    margin-top: 0;
+}
+
+/* Poem Footer Note */
+.poem-footer-note {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #f5ede4;
+    font-size: 0.9rem;
+    color: #b8957a;
+    font-style: italic;
+}
+
+.poem-footer-note p {
+    margin: 0;
+}
+
+/* ---------- RESPONSIVE POEM PAGE ---------- */
+@media (max-width: 700px) {
+    .poem-page {
+        margin: 2rem auto 3rem;
+        padding: 0 1.2rem;
+    }
+
+    .poem-header h1 {
+        font-size: 2rem;
+    }
+
+    .poem-body-full {
+        font-size: 1rem;
+        line-height: 2;
+    }
+
+    .poem-stanza {
+        margin-bottom: 1.5rem;
+    }
+
+    .poem-back {
+        font-size: 0.85rem;
+    }
+}

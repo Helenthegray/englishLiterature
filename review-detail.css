@@ -1,0 +1,423 @@
+/* ============================================
+   REVIEW DETAIL PAGE STYLES
+   Old Paper Background
+   Elegant Brown Theme
+   ============================================ */
+
+/* ---------- PAGE BACKGROUND ---------- */
+.review-detail-page {
+    position: relative;
+    min-height: 100vh;
+    padding: 3rem 2rem 2rem;
+    background: url('images/oldpaper.jpg') center/cover fixed;
+    background-color: #f5ede4;
+}
+
+/* Subtle overlay to soften the background */
+.review-detail-page::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(245, 237, 228, 0.4);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* All content sits on top */
+.review-detail-page > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* ---------- BACK LINK ---------- */
+.review-back {
+    display: inline-block;
+    font-size: 0.9rem;
+    color: #6b4c3a;
+    text-decoration: none;
+    margin-bottom: 2rem;
+    transition: color 0.2s, transform 0.2s;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 0.5rem 1.2rem;
+    border-radius: 30px;
+    backdrop-filter: blur(4px);
+    border: 1px solid rgba(107, 76, 58, 0.15);
+}
+
+.review-back:hover {
+    color: #a8433a;
+    transform: translateX(-4px);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+/* ---------- REVIEW CONTENT CARD ---------- */
+.review-detail-card {
+    max-width: 800px;
+    margin: 0 auto;
+    background: rgba(255, 252, 245, 0.88);
+    backdrop-filter: blur(8px);
+    border-radius: 20px;
+    padding: 3.5rem;
+    box-shadow: 0 8px 40px rgba(43, 24, 16, 0.1);
+    border: 1px solid rgba(215, 190, 170, 0.25);
+    position: relative;
+}
+
+/* Subtle paper grain overlay */
+.review-detail-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('images/paper-grain.png') repeat;
+    opacity: 0.04;
+    pointer-events: none;
+    border-radius: 20px;
+}
+
+/* ---------- REVIEW HEADER ---------- */
+.review-detail-header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.review-detail-category {
+    display: inline-block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: #b8957a;
+    background: rgba(215, 190, 170, 0.15);
+    padding: 0.3rem 1.2rem;
+    border-radius: 20px;
+    margin-bottom: 0.8rem;
+}
+
+.review-detail-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #2c1810;
+    font-family: Georgia, serif;
+    margin-bottom: 0.2rem;
+    letter-spacing: -0.5px;
+}
+
+.review-detail-author {
+    font-size: 1.2rem;
+    color: #6b4c3a;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.review-detail-divider {
+    width: 80px;
+    height: 2px;
+    background: #b8957a;
+    margin: 1rem auto 1.2rem;
+}
+
+.review-detail-meta {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+    color: #8a6a50;
+}
+
+.review-detail-meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+.review-detail-meta i {
+    color: #b8957a;
+}
+
+/* ---------- REVIEW BODY ---------- */
+.review-detail-body {
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: #2c1810;
+}
+
+.review-intro {
+    margin-top: 0;
+}
+
+/* Dropcap */
+.dropcap {
+    float: left;
+    font-size: 3.8rem;
+    font-weight: 700;
+    line-height: 1;
+    color: #6b4c3a;
+    margin-right: 0.4rem;
+    margin-top: 0.15rem;
+    font-family: Georgia, serif;
+}
+
+.review-detail-body p {
+    margin-bottom: 1.2rem;
+}
+
+.review-detail-body em {
+    color: #8a6a50;
+    font-style: italic;
+}
+
+/* Blockquote */
+.review-detail-body blockquote {
+    margin: 2rem 0;
+    padding: 1.5rem 2rem;
+    background: rgba(215, 190, 170, 0.12);
+    border-left: 4px solid #8a6a50;
+    border-radius: 0 12px 12px 0;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: #2c1810;
+}
+
+.review-detail-body blockquote cite {
+    display: block;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+    color: #6b4c3a;
+    font-style: normal;
+}
+
+/* Review Highlight Box */
+.review-highlight {
+    background: rgba(215, 190, 170, 0.1);
+    border-radius: 12px;
+    padding: 1.5rem 2rem;
+    margin: 2rem 0;
+    border: 1px solid rgba(215, 190, 170, 0.2);
+}
+
+.review-highlight h4 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #2c1810;
+    margin-bottom: 0.8rem;
+    font-family: Georgia, serif;
+}
+
+.review-highlight ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.review-highlight ul li {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid rgba(215, 190, 170, 0.12);
+    font-size: 0.95rem;
+    color: #4a3020;
+}
+
+.review-highlight ul li:last-child {
+    border-bottom: none;
+}
+
+.review-highlight ul li strong {
+    color: #6b4c3a;
+}
+
+/* ---------- REVIEW FOOTER ---------- */
+.review-detail-footer {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(215, 190, 170, 0.3);
+}
+
+.review-detail-rating {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.review-detail-rating .star {
+    color: #d4a0a0;
+}
+
+.review-detail-rating .star:last-of-type {
+    color: #a8433a;
+}
+
+.rating-label {
+    font-size: 1rem;
+    color: #6b4c3a;
+    margin-left: 0.5rem;
+    font-weight: 500;
+    font-family: Georgia, serif;
+}
+
+/* Tags */
+.review-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    color: #6b4c3a;
+    background: rgba(215, 190, 170, 0.15);
+    padding: 0.2rem 1rem;
+    border-radius: 20px;
+    border: 1px solid rgba(215, 190, 170, 0.15);
+}
+
+.review-date {
+    font-size: 0.85rem;
+    color: #b8957a;
+    font-style: italic;
+}
+
+/* ---------- RELATED REVIEWS ---------- */
+.related-reviews {
+    max-width: 800px;
+    margin: 3rem auto 0;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(215, 190, 170, 0.25);
+}
+
+.related-reviews h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2c1810;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.related-item {
+    display: block;
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(4px);
+    border-radius: 12px;
+    padding: 1.2rem;
+    text-decoration: none;
+    color: inherit;
+    text-align: center;
+    border: 1px solid rgba(215, 190, 170, 0.15);
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+.related-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(43, 24, 16, 0.08);
+    background: rgba(255, 255, 255, 0.85);
+}
+
+.related-category {
+    display: inline-block;
+    font-size: 0.6rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    color: #b8957a;
+    margin-bottom: 0.2rem;
+}
+
+.related-item h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c1810;
+    font-family: Georgia, serif;
+    margin: 0.2rem 0;
+}
+
+.related-item p {
+    font-size: 0.85rem;
+    color: #6b4c3a;
+    font-style: italic;
+    margin: 0;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+    .review-detail-page {
+        padding: 2rem 1rem;
+    }
+
+    .review-detail-card {
+        padding: 2rem 1.5rem;
+    }
+
+    .review-detail-header h1 {
+        font-size: 2.2rem;
+    }
+
+    .related-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .review-detail-page {
+        padding: 1.5rem 0.8rem;
+    }
+
+    .review-detail-card {
+        padding: 1.5rem 1.2rem;
+        border-radius: 16px;
+    }
+
+    .review-detail-header h1 {
+        font-size: 1.8rem;
+    }
+
+    .review-detail-body {
+        font-size: 1rem;
+        line-height: 1.8;
+    }
+
+    .dropcap {
+        font-size: 2.8rem;
+        margin-right: 0.3rem;
+    }
+
+    .review-detail-meta {
+        font-size: 0.75rem;
+        gap: 0.8rem;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .review-detail-rating {
+        font-size: 1.4rem;
+    }
+
+    .related-grid {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+
+    .review-detail-body blockquote {
+        padding: 1rem 1.2rem;
+        font-size: 1rem;
+    }
+
+    .review-highlight {
+        padding: 1rem 1.2rem;
+    }
+}
